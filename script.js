@@ -1,4 +1,7 @@
 window.addEventListener("load", () => {
+  const backButton = document.querySelector("#backButton");
+  backButton?.addEventListener("click", () => window.history.back());
+
   const video = document.createElement("video");
   const divVideo = document.querySelector(".divVideo");
   const fallbackImg = document.querySelector(".divVideo img");
