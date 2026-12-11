@@ -1,96 +1,35 @@
-# 👾 Projeto 404 – Monstrinho
+# Página 404 — Monstrinho
 
-Uma página de **Erro 404 (Not Found)** criativa e moderna, desenvolvida para transformar uma experiência negativa em algo visualmente marcante e interativo.
+Página estática de erro 404 com ilustração de um personagem e vídeo em loop ao fundo. O vídeo inicia após o carregamento da página; a imagem `img/monstro.webp` permanece como representação visual no HTML.
 
-O projeto apresenta um **personagem monstrinho roxo** como elemento central, combinado com **vídeo em background dinâmico**, foco em performance e design totalmente responsivo.
+## Tecnologias
 
----
+- HTML5
+- CSS3
+- JavaScript sem bibliotecas
+- SVG, imagem WebP e vídeo MP4
 
-## 📸 Preview
-
-<div align="center">
-  <img src="img/monstro.webp" alt="Preview do Monstrinho 404" width="300">
-</div>
-
----
-
-## 🚀 Tecnologias Utilizadas
-
-- **HTML5** – Estruturação semântica e acessível.
-- **CSS3** – Layout com Flexbox, posicionamento absoluto, gradientes, sombras e animações suaves.
-- **JavaScript (Vanilla JS)** – Manipulação do DOM e injeção otimizada do vídeo de fundo.
-- **SVG** – Renderização vetorial escalável do “404”.
-- **Google Fonts (Poppins)** – Tipografia moderna e legível.
-
----
-
-## ✨ Principais Funcionalidades
-
-✔ **Vídeo em Background**
-
-- Carregamento assíncrono do vídeo (`Flow.mp4`)
-- Ajuste automático para tela cheia
-- Otimização para performance e fluidez
-
-✔ **Design Responsivo**
-
-- Layout adaptável para desktop, tablet e mobile
-- Ajustes inteligentes de proporção e alinhamento
-
-✔ **Interatividade Visual**
-
-- Efeitos de hover suaves
-- Feedback visual nos botões e navegação
-- Transições refinadas
-
-✔ **Legibilidade em Fundo Dinâmico**
-
-- Uso de sombras e contraste estratégico
-- Equilíbrio entre estética e usabilidade
-
----
-
-## 📂 Estrutura do Projeto
-
-```
-📁 projeto-404-monstrinho
- ├── index.html      # Estrutura principal
- ├── style.css       # Estilização e responsividade
- ├── script.js       # Lógica do vídeo e manipulação do DOM
- └── img/            # Imagens, vetores e vídeo
-```
-
----
-
-## 🔧 Como Executar Localmente
-
-1️⃣ Clone o repositório:
+## Executar localmente
 
 ```bash
-git clone https://github.com/seu-usuario/Page-Erro404-Animation.git
-```
-
-2️⃣ Acesse a pasta do projeto:
-
-```bash
+git clone https://github.com/Ylgner-Witoszynski/Page-Erro404-Animation.git
 cd Page-Erro404-Animation
+python -m http.server 8000
 ```
 
-3️⃣ Abra o arquivo `index.html` no navegador.
+Acesse [http://localhost:8000](http://localhost:8000). Também é possível abrir `index.html` diretamente no navegador.
 
----
+## Estrutura
 
-## 🎯 Objetivo do Projeto
+- `index.html` — conteúdo da página
+- `style.css` — layout, responsividade e animações
+- `script.js` — cria o elemento de vídeo após o carregamento
+- `img/44.svg` — ilustração do número 404
+- `img/monstro.webp` — imagem do personagem
+- `img/monstro.mp4` — vídeo de fundo
 
-Este projeto foi desenvolvido para praticar:
+## Preview
 
-- Manipulação do DOM com JavaScript
-- Controle de mídia via JS
-- Responsividade moderna com CSS
-- Estruturação limpa e organizada de arquivos
+![Preview do Monstrinho 404](img/monstro.webp)
 
----
-
-Desenvolvido com 💜 por **Ylgner Witoszynski Santana**
-
----
+Projeto de estudo de HTML, CSS e JavaScript por [Ylgner Witoszynski Santana](https://github.com/Ylgner-Witoszynski).
